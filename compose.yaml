@@ -1,0 +1,16 @@
+name: looper
+
+services:
+  looper:
+    container_name: looper
+    image: node:22.16.0-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "127.0.0.1:3848:3848"
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3848"
+      NEXT_TELEMETRY_DISABLED: "1"
+    command: ["bash", "-lc", "npm install && npx tsx server.ts"]

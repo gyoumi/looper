@@ -1,0 +1,378 @@
+.page {
+  color-scheme: dark;
+  min-height: calc(100vh - 2.4rem);
+  padding: 3rem 2rem 4.5rem;
+  background: var(--looper-bg);
+  color: var(--looper-fg);
+  font-family: var(--looper-font), ui-sans-serif, sans-serif;
+  font-size: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  max-width: 88rem;
+  margin: 0 auto 2.5rem;
+  border-bottom: 1px solid var(--looper-border);
+  padding-bottom: 0.8rem;
+}
+
+.heading {
+  margin: 0;
+  font-family: var(--looper-display, var(--looper-font)), Georgia, serif;
+  font-size: 2.8rem;
+  font-weight: 600;
+}
+
+.status {
+  margin: 0;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+  color: var(--looper-muted);
+}
+
+.empty {
+  max-width: 88rem;
+  margin: 4rem auto;
+  text-align: center;
+  color: var(--looper-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem;
+  max-width: 88rem;
+  margin: 0 auto;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 18rem;
+  padding: 1.5rem 1.6rem 1.3rem;
+  background: var(--looper-card);
+  border: 2px solid var(--looper-border);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.issue {
+  font-family: var(--looper-display, var(--looper-font)), Georgia, serif;
+  flex: 1;
+  min-width: 0;
+  padding-right: 1rem;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.done {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  color: var(--looper-fg);
+  font: inherit;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.done:hover {
+  text-decoration: underline;
+}
+
+.stage {
+  margin: 1.1rem 0 0.4rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--looper-accent);
+}
+
+.prompt,
+.promptBox {
+  margin: 0 0 1.1rem;
+  font-size: 1.35rem;
+  line-height: 1.35;
+}
+
+.prompt {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: text;
+}
+
+.promptText {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.prompt:hover .promptText {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.promptMore {
+  color: var(--looper-accent);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.promptBox {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.45rem 0.55rem;
+  border: 1px solid var(--looper-border);
+  background: var(--looper-bg);
+  color: var(--looper-fg);
+  font: inherit;
+  resize: vertical;
+}
+
+.promptDialog {
+  width: min(52rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 4rem);
+  margin: auto;
+  padding: 0;
+  border: 2px solid var(--looper-border);
+  background: var(--looper-card);
+  color: var(--looper-fg);
+  font-family: inherit;
+}
+
+.promptDialog::backdrop {
+  background: rgba(20, 14, 10, 0.72);
+}
+
+.promptDialogInner {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: calc(100vh - 4rem);
+  padding: 1.4rem 1.5rem 1.2rem;
+}
+
+.promptDialogTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.promptDialogTitle {
+  margin: 0;
+  font-family: var(--looper-display, var(--looper-font)), Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.promptDialogBox {
+  display: block;
+  width: 100%;
+  min-height: 18rem;
+  box-sizing: border-box;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--looper-border);
+  background: var(--looper-bg);
+  color: var(--looper-fg);
+  font: inherit;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  resize: vertical;
+}
+
+.promptDialogActions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.promptSave {
+  appearance: none;
+  background: var(--looper-accent);
+  color: var(--looper-bg);
+  border: 0;
+  padding: 0.45rem 0.95rem;
+  font: inherit;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.fields {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.tabs {
+  display: inline-flex;
+  flex: 0 1 auto;
+  min-width: 0;
+  border: 1px solid var(--looper-border);
+  background: var(--looper-bg);
+}
+
+.tab {
+  appearance: none;
+  margin: 0;
+  padding: 0.35rem 0.7rem;
+  border: 0;
+  border-right: 1px solid var(--looper-border);
+  background: transparent;
+  color: var(--looper-muted);
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.tab:last-child {
+  border-right: 0;
+}
+
+.tabOn {
+  background: var(--looper-accent);
+  color: var(--looper-bg);
+}
+
+.tab:hover:not(.tabOn) {
+  color: var(--looper-fg);
+}
+
+.tab:focus {
+  outline: none;
+}
+
+.tab:focus-visible {
+  outline: 2px solid var(--looper-accent);
+  outline-offset: -2px;
+}
+
+.rounds {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--looper-muted);
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.roundsControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.roundsInput,
+.roundsCustom,
+.nextInput {
+  padding: 0.35rem 0.55rem;
+  border: 1px solid var(--looper-border);
+  background: var(--looper-bg);
+  color: var(--looper-fg);
+  font: inherit;
+  font-size: 1.05rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.roundsInput {
+  width: 9.5rem;
+}
+
+.nextInput {
+  width: 13.2rem;
+}
+
+.roundsCustom {
+  width: 5.5rem;
+}
+
+.meta {
+  margin: 0.85rem 0 0;
+  color: var(--looper-muted);
+  font-size: 1.05rem;
+}
+
+.wait {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0.85rem 0 0;
+}
+
+.waitTrack {
+  display: flex;
+  justify-content: flex-start;
+  height: 0.55rem;
+  border: 1px solid var(--looper-border);
+  background: var(--looper-bg);
+  overflow: hidden;
+}
+
+.waitFill {
+  display: block;
+  height: 100%;
+  margin-left: 0;
+  background: var(--looper-accent);
+  transform-origin: left center;
+  transition: width 0.4s linear;
+}
+
+.waitLabel {
+  color: var(--looper-accent);
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cardWarn {
+  border-color: var(--looper-warn);
+}
+
+.pipeAlert {
+  margin: 0.85rem 0 0;
+  color: var(--looper-warn);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+
+.statusWarn {
+  color: var(--looper-warn);
+}
+
+@media (max-width: 56rem) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

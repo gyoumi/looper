@@ -1,0 +1,15 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--looper-font), ui-sans-serif, system-ui, sans-serif;
+  background: #241c16;
+  color: #f3ece0;
+}

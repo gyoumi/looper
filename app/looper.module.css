@@ -1,0 +1,10 @@
+.page {
+  --looper-display: var(--looper-serif);
+  --looper-bg: #241c16;
+  --looper-fg: #f3ece0;
+  --looper-muted: #b8a994;
+  --looper-card: #3a2f24;
+  --looper-border: #d4c4a8;
+  --looper-accent: #e0a04a;
+  --looper-warn: #e07a5f;
+}
